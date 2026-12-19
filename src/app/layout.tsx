@@ -9,83 +9,27 @@ import SocketProvider from "@/components/provider/SocketProvider";
 import { App as AntdApp, ConfigProvider } from "antd";
 import { LayoutClient } from "./layout-client";
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://novawave.vercel.app";
+const title = "NovaWave - N?n t?ng nghe nh?c tr?c tuy?n v? ph?ng nghe chung";
+const description = "Kh?m ph? ?m nh?c, t?o playlist v? nghe nh?c c?ng b?n b? tr?n NovaWave.";
+
 export const metadata: Metadata = {
-  // metadataBase: new URL("https://novawave.vercel.app"),
-  title: {
-    default: "Novawave - Nền tảng nghe nhạc trực tuyến & Phòng stream chung",
-    template: "%s | Novawave"
-  },
-  description: "Trải nghiệm âm nhạc chất lượng cao, tạo phòng nghe nhạc cùng bạn bè và khám phá những album mới nhất trên Novawave. Kết nối cộng đồng yêu nhạc đỉnh cao.",
-  keywords: [
-    "music streaming",
-    "nghe nhạc trực tuyến",
-    "phòng nghe nhạc",
-    "novawave",
-    "listen together",
-    "âm nhạc chất lượng cao",
-    "social music",
-    "tạo playlist"
-  ],
-  authors: [{ name: "Novawave Team", url: "https://novawave.vercel.app" }],
-  creator: "Novawave",
-  publisher: "Novawave",
-  formatDetection: {
-    email: false,
-    address: false,
-    telephone: false,
-  },
-  alternates: {
-    canonical: "/",
-  },
-  openGraph: {
-    type: "website",
-    locale: "vi_VN",
-    url: "https://novawave.vercel.app",
-    title: "Novawave - Kết nối đam mê âm nhạc",
-    description: "Nền tảng nghe nhạc trực tuyến hàng đầu hỗ trợ tạo phòng nghe chung thời gian thực.",
-    siteName: "Novawave",
-    images: [
-      {
-        url: "/images/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Novawave Music Platform",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Novawave - Music Streaming",
-    description: "Listen to music together with your friends in real-time.",
-    images: ["/images/logo.png"],
-    creator: "@novawave",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
-  icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon-16x16.png",
-    apple: "/apple-touch-icon.png",
-  },
-  manifest: "/site.webmanifest",
+  metadataBase: new URL(siteUrl),
+  title: { default: title, template: "%s | NovaWave" },
+  description,
+  applicationName: "NovaWave",
+  creator: "NovaWave",
+  publisher: "NovaWave",
   category: "music",
-  verification: {
-    google: "xDEvHQlti5yGybXRoWu8DnQBiF0710mHHsqVMG1AZkc",
-  },
+  icons: { icon: "/icon.png", apple: "/apple-touch-icon.png" },
+  openGraph: { type: "website", locale: "vi_VN", siteName: "NovaWave", title, description, images: [{ url: "/social-card.png", width: 1200, height: 630, alt: "NovaWave" }] },
+  twitter: { card: "summary_large_image", title, description, images: ["/social-card.png"] },
+  robots: { index: true, follow: true },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="vi">
       <body className="antialiased">
         <QueryProvider>
           <ConfigProvider
