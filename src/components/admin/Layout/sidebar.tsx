@@ -138,7 +138,7 @@ export default function SideBar() {
                     width={150}
                     height={130}
                     className="rounded-2xl mx-auto mb-4 cursor-pointer"
-                    onClick={() => router.push("/")}
+                    onClick={() => router.push("/home")}
                 />
 
                 <Menu

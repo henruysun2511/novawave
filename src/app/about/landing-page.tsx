@@ -21,7 +21,7 @@ const sections = [
 ];
 
 function Brand() {
-  return <Link className="nw-brand" href="/about" aria-label="NovaWave — Giới thiệu"><Image src="/images/logo.png" alt="NovaWave" width={673} height={234} priority /></Link>;
+  return <Link className="nw-brand" href="/" aria-label="NovaWave — Giới thiệu"><Image src="/images/logo.png" alt="NovaWave" width={673} height={234} priority /></Link>;
 }
 function Action({ href, children, secondary = false }: { href: string; children: React.ReactNode; secondary?: boolean }) {
   return <Link prefetch={false} href={href} className={secondary ? "nw-button nw-button-outline" : "nw-button"}>{children}<ArrowRightOutlined /></Link>;
@@ -46,7 +46,7 @@ export function LandingPage() {
         <div className="nw-wrap nw-header-inner">
           <Brand />
           <nav aria-label="Điều hướng giới thiệu"><a href="#features">Tính năng</a><a href="#rooms">Phòng nghe nhạc</a><a href="#artists">Nghệ sĩ</a></nav>
-          <div className="nw-header-actions"><Link prefetch={false} href="/auth/login" className="nw-login">Đăng nhập</Link><Link prefetch={false} href="/" className="nw-header-cta">Vào NovaWave <ArrowRightOutlined /></Link></div>
+          <div className="nw-header-actions"><Link prefetch={false} href="/auth/login" className="nw-login">Đăng nhập</Link><Link prefetch={false} href="/home" className="nw-header-cta">Vào NovaWave <ArrowRightOutlined /></Link></div>
         </div>
       </header>
       <main id="main">
@@ -57,7 +57,7 @@ export function LandingPage() {
               <p className="nw-kicker"><span className="nw-dot" /> Âm nhạc không chỉ để nghe.</p>
               <h1>Nghe theo cách<br /> <em>của bạn.</em></h1>
               <p className="nw-hero-subtitle">Khám phá những giai điệu mới, chạm vào từng khoảnh khắc của bản nhạc và kết nối với những người cùng chung nhịp.</p>
-              <div className="nw-actions"><Action href="/">Bắt đầu khám phá</Action><a href="#features" className="nw-button nw-button-outline">Xem tính năng ↓</a></div>
+              <div className="nw-actions"><Action href="/home">Bắt đầu khám phá</Action><a href="#features" className="nw-button nw-button-outline">Xem tính năng ↓</a></div>
             </ScrollReveal>
             <ScrollReveal className="nw-hero-art" variant="fadeRight" delay={0.12} immediate>
               <div className="nw-hero-disc" aria-hidden="true"><div>NW<span>33⅓</span></div></div>
@@ -83,7 +83,7 @@ export function LandingPage() {
             <h2>Nhìn thấy cả<br /> <em>giai điệu.</em></h2>
             <p>Sóng âm không chỉ để tùy biến giao diện. Nó đồng bộ hai chiều với thanh tiến trình, giúp bạn chuyển ngay đến đoạn nhạc mình muốn nghe.</p>
             <Points items={["Tua nhạc trực tiếp trên waveform hoặc thanh tiến trình.", "Phát bài hát đơn, album, playlist và hàng đợi.", "Theo dõi thông tin bài hát và nghệ sĩ khi đang nghe."]} />
-            <Action href="/">Khám phá thư viện nhạc</Action>
+            <Action href="/home">Khám phá thư viện nhạc</Action>
             <div className="nw-inline-shot"><Shot file="songwave.png" alt="Trình phát bài hát thực tế với sóng âm và thanh tiến trình" caption="Trình phát thật trong NovaWave" /></div>
           </ScrollReveal>
           <ScrollReveal variant="fadeRight" delay={0.1} once><WaveDemo /></ScrollReveal>
@@ -160,12 +160,12 @@ export function LandingPage() {
         <section id="premium" className="nw-section nw-wrap">
           <ScrollReveal className="nw-section-intro"><div><span className="nw-kicker">GÓI DỊCH VỤ</span><h2>Giai điệu. <em>Không gián đoạn.</em></h2></div><p>Chọn cách nghe phù hợp với bạn. Xem thông tin gói và giá hiện tại ngay trong ứng dụng.</p></ScrollReveal>
           <div className="nw-plans">
-            <ScrollReveal as="article" variant="fadeLeft"><span className="nw-plan-icon"><CustomerServiceOutlined /></span><h3>NovaWave Free</h3><p>Khám phá âm nhạc và nghe với quảng cáo.</p><Points items={["Duyệt kho nhạc và playlist", "Tạo tài khoản và thư viện cá nhân", "Trải nghiệm nghe có quảng cáo"]} /><Action href="/" secondary>Khám phá miễn phí</Action></ScrollReveal>
+            <ScrollReveal as="article" variant="fadeLeft"><span className="nw-plan-icon"><CustomerServiceOutlined /></span><h3>NovaWave Free</h3><p>Khám phá âm nhạc và nghe với quảng cáo.</p><Points items={["Duyệt kho nhạc và playlist", "Tạo tài khoản và thư viện cá nhân", "Trải nghiệm nghe có quảng cáo"]} /><Action href="/home" secondary>Khám phá miễn phí</Action></ScrollReveal>
             <ScrollReveal as="article" className="nw-premium" variant="fadeRight" delay={0.1}><span className="nw-plan-icon"><CrownOutlined /></span><h3>NovaWave Premium</h3><p>Tập trung vào điều bạn yêu: âm nhạc.</p><Points items={["Trải nghiệm nghe không quảng cáo", "Đăng ký gói qua hệ thống thanh toán"]} /><Action href="/plan">Xem gói Premium</Action></ScrollReveal>
           </div>
           <div className="nw-ecosystem"><ScrollReveal as="article" delay={0.00}><ShoppingCartOutlined /><div><h3>Mua bán & thanh toán</h3><p>Khám phá sản phẩm, giỏ hàng và lịch sử giao dịch.</p><Link prefetch={false} href="/product">Xem sản phẩm <ArrowRightOutlined /></Link></div></ScrollReveal><ScrollReveal as="article" delay={0.09}><BellOutlined /><div><h3>Thông báo realtime</h3><p>Nhận thông báo về các hoạt động liên quan đến tài khoản.</p></div></ScrollReveal><ScrollReveal as="article" delay={0.18}><BarChartOutlined /><div><h3>Hệ thống quản trị</h3><p>Quản lý bài hát, nghệ sĩ, báo cáo, người dùng và nội dung.</p></div></ScrollReveal></div>
         </section>
-        <section className="nw-final"><ScrollReveal className="nw-wrap" variant="scaleUp"><span className="nw-kicker">Sẵn sàng bắt nhịp?</span><h2>Âm nhạc bắt đầu<br /> <em>từ bạn.</em></h2><div className="nw-actions"><Action href="/">Vào NovaWave</Action><Action href="/auth/register" secondary>Tạo tài khoản</Action></div></ScrollReveal></section>
+        <section className="nw-final"><ScrollReveal className="nw-wrap" variant="scaleUp"><span className="nw-kicker">Sẵn sàng bắt nhịp?</span><h2>Âm nhạc bắt đầu<br /> <em>từ bạn.</em></h2><div className="nw-actions"><Action href="/home">Vào NovaWave</Action><Action href="/auth/register" secondary>Tạo tài khoản</Action></div></ScrollReveal></section>
       </main>
       <footer className="nw-footer"><div className="nw-wrap"><Brand /><span>© {new Date().getFullYear()} NovaWave · Created by Nhat Huy</span><a href="#top">Về đầu trang ↑</a></div></footer>
     </div>

@@ -53,7 +53,7 @@ export default function AuthInitializerProvider({
   }, [setAuth, logout]);
 
   // Trang giới thiệu dùng nội dung công khai và không phụ thuộc vào đăng nhập.
-  if (!ready && pathname !== "/about") return null;
+  if (!ready && pathname !== "/") return null;
 
   return <>{children}</>;
 }

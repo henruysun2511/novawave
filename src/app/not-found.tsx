@@ -30,7 +30,7 @@ export default function NotFound() {
 
         {/* Action Buttons */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <Link href="/">
+          <Link href="/home">
             <Button
               size="large"
               className="!bg-[#25A26A] !text-black !border-0 !font-semibold hover:!bg-green-600 transition-all duration-300 rounded-lg px-8"
@@ -38,7 +38,7 @@ export default function NotFound() {
               Quay lại Trang Chủ
             </Button>
           </Link>
-          <Link href="/">
+          <Link href="/home">
             <Button
               size="large"
               className="!bg-transparent !text-[#25A26A] !border-2 !border-[#25A26A] !font-semibold hover:!bg-[#25A26A] hover:!text-black transition-all duration-300 rounded-lg px-8"
@@ -54,7 +54,7 @@ export default function NotFound() {
             Cần giúp đỡ? Liên hệ với chúng tôi
           </p>
           <div className="flex justify-center gap-6 text-[#25A26A]">
-            <Link href="/about" className="hover:text-green-600 transition-colors">
+            <Link href="/" className="hover:text-green-600 transition-colors">
               Về chúng tôi
             </Link>
             <span className="text-[#404040]">•</span>

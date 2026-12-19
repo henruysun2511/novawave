@@ -50,7 +50,7 @@ export default function Footer() {
                 <div className="flex flex-col gap-2">
                     <h3 className="font-semibold text-lg mb-2">Về {siteName}</h3>
                     <ul className="flex flex-col gap-1 text-gray-300 text-sm">
-                        <li><Link className="hover:text-green" href="/about">Về chúng tôi</Link></li>
+                        <li><Link className="hover:text-green" href="/">Về chúng tôi</Link></li>
                         <li className="hover:text-green cursor-pointer">Chính sách bảo mật</li>
                         <li className="hover:text-green cursor-pointer">Chính sách khách hàng</li>
                         <li className="hover:text-green cursor-pointer">Điều khoản sử dụng</li>

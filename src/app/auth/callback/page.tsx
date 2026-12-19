@@ -33,7 +33,7 @@ export default function GoogleCallbackPage() {
 
 
     setTimeout(() => {
-      router.replace("/");
+      router.replace("/home");
     }, 500); 
   }, []);
 

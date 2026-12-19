@@ -13,15 +13,14 @@ export function middleware(request: NextRequest) {
   // 1. Xác định loại route
   const isPublicContentRoute = publicContentRoutes.some((route) => pathname.startsWith(route));
   const isAuthRoute = authRoutes.some((route) => pathname.startsWith(route));
-  const isHomePage = pathname === '/';
-  const isPublicRoute = isPublicContentRoute || isAuthRoute || isHomePage;
+  const isPublicRoute = isPublicContentRoute || isAuthRoute || pathname === '/' || pathname === '/home';
 
   // 2. NẾU LÀ TRANG AUTH (Login/Register) và đã có token HỢP LỆ -> Về trang chủ
   if (isAuthRoute && token) {
     try {
       const decoded = jwtDecode<UserJwtPayload>(token);
       if (decoded.exp > Math.floor(Date.now() / 1000)) {
-        return NextResponse.redirect(new URL('/', request.url));
+        return NextResponse.redirect(new URL('/home', request.url));
       }
     } catch (e) {
       // Token lỗi thì kệ, cho ở lại trang login để login lại
@@ -63,6 +62,6 @@ export function middleware(request: NextRequest) {
 // Routes to run middleware on
 export const config = {
   matcher: [
-    '/((?!api|_next/static|_next/image|favicon.ico|images|videos).*)',
+    '/((?!api|_next/static|_next/image|favicon.ico|images|videos|audios).*)',
   ],
 };

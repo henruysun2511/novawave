@@ -19,12 +19,12 @@ export default function PaymentReturnPage() {
     if (status === "PAID") {
       toast.success("Thanh toán thành công 🎉");
       setTimeout(() => {
-        router.replace("/");
+        router.replace("/home");
       }, 1500);
     } else {
       toast.error("Thanh toán thất bại hoặc bị huỷ");
       setTimeout(() => {
-        router.replace("/");
+        router.replace("/home");
       }, 1500);
     }
   }, [status]);

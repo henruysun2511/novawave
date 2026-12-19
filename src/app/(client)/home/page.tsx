@@ -79,7 +79,7 @@ export default function HomePage() {
         <section className="mt-16">
           <div className="flex items-center justify-between">
             <Title>Nhạc Pop trẻ trung năng động</Title>
-            <button className="text-base text-text-secondary hover:text-emerald-500 transition-colors" onClick={() => router.push('genre')}>Xem tất cả</button>
+            <button className="text-base text-text-secondary hover:text-emerald-500 transition-colors" onClick={() => router.push('/genre')}>Xem tất cả</button>
           </div>
           <div className="mt-6">
             {isPopPending ? (
@@ -96,7 +96,7 @@ export default function HomePage() {
         <section className="mt-16">
           <div className="flex items-center justify-between">
             <Title>Cháy cùng rock</Title>
-            <button className="text-base text-text-secondary hover:text-emerald-500 transition-colors" onClick={() => router.push('genre')}>Xem tất cả</button>
+            <button className="text-base text-text-secondary hover:text-emerald-500 transition-colors" onClick={() => router.push('/genre')}>Xem tất cả</button>
           </div>
           <div className="mt-6">
             {isRockPending ? (
@@ -113,7 +113,7 @@ export default function HomePage() {
         <section className="mt-16">
           <div className="flex items-center justify-between">
             <Title>Thất tình à? Mở Ballad nghe nhé!</Title>
-            <button className="text-base text-text-secondary hover:text-emerald-500 transition-colors" onClick={() => router.push('genre')}>Xem tất cả</button>
+            <button className="text-base text-text-secondary hover:text-emerald-500 transition-colors" onClick={() => router.push('/genre')}>Xem tất cả</button>
           </div>
           <div className="mt-6">
             {isBalladPending ? (

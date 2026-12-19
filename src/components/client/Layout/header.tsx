@@ -139,7 +139,7 @@ export default function Header() {
             <>
                 {/* Mobile Header: Giảm z-index xuống để Drawer có thể đè lên nếu cần, hoặc giữ nguyên nhưng Drawer phải cao hơn */}
                 <div className="flex items-center justify-between py-3 px-4 bg-black/95 backdrop-blur-md border-b border-white/5 sticky top-0 z-[1000]">
-                    <img src={logoUrl} alt="Logo" className='h-8 w-auto cursor-pointer' onClick={() => router.push("/")} />
+                    <img src={logoUrl} alt="Logo" className='h-8 w-auto cursor-pointer' onClick={() => router.push("/home")} />
                     <div className="flex items-center gap-4">
                         <SearchOutlined className="text-white/80 text-xl" onClick={() => setSearchOpen(true)} />
                         <Notification />
@@ -239,7 +239,7 @@ export default function Header() {
                     alt="Logo"
                     width={180}
                     height={180}
-                    onClick={() => router.push("/")}
+                    onClick={() => router.push("/home")}
                     className='cursor-pointer pl-2 lg:pl-5 w-32 lg:w-48 h-auto'
                 />
 

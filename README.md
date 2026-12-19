@@ -38,11 +38,14 @@ NovaWave là một nền tảng nghe nhạc trực tuyến (music streaming plat
 - 📋 **Playlist cá nhân** – Tạo, chỉnh sửa và quản lý danh sách bài hát
 - 🏠 **Phòng nghe nhạc (Room)** – Nghe nhạc cùng nhau theo thời gian thực qua WebSocket
 - 🔍 **Tìm kiếm** – Tìm kiếm bài hát, nghệ sĩ, album, playlist, thể loại nhanh chóng
-- 🛒 **Giỏ hàng & Thanh toán** – Mua nhạc / gói Premium
+- 🛒 **Giỏ hàng & Thanh toán** – Mua nhạc / gói Premium qua PayOS
 - 📰 **Tin tức** – Cập nhật tin tức âm nhạc mới nhất
+- 🏷️ **Sản phẩm (Product)** – Mua bán nhạc, album vật lý / digital
+- 🚨 **Báo cáo (Report)** – Báo cáo bài hát, nội dung vi phạm
+- 📢 **Quảng cáo (Advertisement)** – Quảng cáo trên nền tảng, quản lý quảng cáo
 - 👤 **Hồ sơ cá nhân** – Quản lý thông tin tài khoản
 - 🔐 **Xác thực đầy đủ** – Đăng nhập, đăng ký, quên mật khẩu, xác minh OTP
-- 🛡️ **Bảng quản trị (Admin)** – Quản lý toàn bộ nền tảng
+- 🛡️ **Bảng quản trị (Admin)** – Quản lý tài khoản, nghệ sĩ, bài hát, album, thể loại, tin tức, quảng cáo, sản phẩm, báo cáo, quyền, cấu hình website
 
 ---
 
@@ -64,6 +67,7 @@ NovaWave là một nền tảng nghe nhạc trực tuyến (music streaming plat
 | [Ant Design Charts](https://charts.ant.design/) | 2 | Data visualization |
 | [TinyMCE React](https://www.tiny.cloud/) | 6 | Rich text editor |
 | [Swiper](https://swiperjs.com/) | 12 | Touch slider / carousel |
+| [react-h5-audio-player](https://www.npmjs.com/package/react-h5-audio-player) | 3 | Audio player component |
 | [jwt-decode](https://github.com/auth0/jwt-decode) | 4 | JWT token decoding |
 
 ---

@@ -21,7 +21,7 @@ export default function LoginPage() {
             onSuccess: () => {
                 toast.success("Đăng nhập thành công");
                 router.refresh();
-                router.push("/");
+                router.push("/home");
             },
             onError: (error) => {
                 const err = error as any;

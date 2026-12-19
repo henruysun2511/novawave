@@ -6,7 +6,7 @@ type MenuItem = Required<MenuProps>['items'][number];
 
 export default function MenuBar() {
     const items: MenuItem[] = [
-        { key: '/', icon: <HomeOutlined />, label: <span className="text-lg font-semibold">Trang chủ</span> },
+        { key: '/home', icon: <HomeOutlined />, label: <span className="text-lg font-semibold">Trang chủ</span> },
         { key: '/playlist', icon: <PlayCircleOutlined />, label: <span className="text-lg font-semibold">Playlist mới nhất</span> },
         { key: '/genre', icon: <AudioOutlined />, label: <span className="text-lg font-semibold">Khám phá thể loại</span> },
         { key: '/artist', icon: <UserOutlined />, label: <span className="text-lg font-semibold">Nghệ sĩ</span> },
@@ -14,7 +14,7 @@ export default function MenuBar() {
         { key: '/room', icon: <TeamOutlined />, label: <span className="text-lg font-semibold">Phòng nghe nhạc chung</span> },
         { key: '/news', icon: <BookOutlined />, label: <span className="text-lg font-semibold">Tin tức</span> },
         { key: '/product', icon: <ShoppingCartOutlined />, label: <span className="text-lg font-semibold">Mua bán</span> },
-        { key: '/about', icon: <InfoCircleOutlined />, label: <span className="text-lg font-semibold">Giới thiệu NovaWave</span> },
+        { key: '/', icon: <InfoCircleOutlined />, label: <span className="text-lg font-semibold">Giới thiệu NovaWave</span> },
     ];
 
     const router = useRouter();
@@ -25,7 +25,7 @@ export default function MenuBar() {
     return (
         <>
             <Menu
-                defaultSelectedKeys={['/']}
+                defaultSelectedKeys={['/home']}
                 mode="inline"
                 theme="dark"
                 items={items}

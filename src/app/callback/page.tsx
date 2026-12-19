@@ -25,7 +25,7 @@ export default function GoogleCallbackPage() {
             setAuth(token, user);
 
             // Đồng bộ thông tin người dùng xong thì về trang chủ
-            router.replace("/");
+            router.replace("/home");
         } catch {
             router.push("/auth/login");
         }

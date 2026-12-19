@@ -31,7 +31,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   useEffect(() => {
     if (!isAuthenticated) {
       const path = window.location.pathname;
-      if (!path.startsWith("/auth")) router.replace("/");
+      if (!path.startsWith("/auth")) router.replace("/auth/login");
       return;
     }
 
