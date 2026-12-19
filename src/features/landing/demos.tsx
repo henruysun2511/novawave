@@ -39,7 +39,7 @@ export function WaveDemo() {
   function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     if (!message.trim()) return;
-    setMoments((items) => [...items, { name: "Bạn", mark: position, message: message.trim(), color: "#7af7b1" }]);
+    setMoments((items) => [...items, { name: "Bạn", mark: position, message: message.trim(), color: "#25a26a" }]);
     setMessage("");
   }
 
@@ -91,7 +91,7 @@ export function WaveDemo() {
 }
 
 const listeners = [
-  { name: "Bạn", role: "Chủ phòng", color: "#7af7b1" },
+  { name: "Bạn", role: "Chủ phòng", color: "#25a26a" },
   { name: "Minh", role: "Thành viên", color: "#b6b2f8" },
   { name: "Linh", role: "Thành viên", color: "#ffc8a2" },
 ];
