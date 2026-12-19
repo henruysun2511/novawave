@@ -4,6 +4,7 @@ import { useAuthStore } from "@/stores/useAuthStore";
 import { UserJwtPayload } from "@/types/body.type";
 import { jwtDecode, } from "jwt-decode";
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 
 
 export default function AuthInitializerProvider({
@@ -11,6 +12,7 @@ export default function AuthInitializerProvider({
 }: {
   children: React.ReactNode;
 }) {
+  const pathname = usePathname();
   const { setAuth, logout } = useAuthStore();
   const [ready, setReady] = useState(false);
 
@@ -50,7 +52,8 @@ export default function AuthInitializerProvider({
     }
   }, [setAuth, logout]);
 
-  if (!ready) return null; // hoặc loading
+  // Trang giới thiệu dùng nội dung công khai và không phụ thuộc vào đăng nhập.
+  if (!ready && pathname !== "/about") return null;
 
   return <>{children}</>;
 }
