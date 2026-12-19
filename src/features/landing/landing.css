@@ -86,6 +86,18 @@
 .nw-index-grid>a>strong{font-size:12px;line-height:1.3;font-weight:650}
 .nw-index-grid>a>span:last-child{font-size:12px;color:#839c8a}
 .nw-split{display:grid;grid-template-columns:minmax(0,.87fr) minmax(0,1.13fr);align-items:center;gap:clamp(30px,6vw,86px);}
+/* Give the waveform showcase extra breathing room within the shared wrapper. */
+.nw-landing #waveform {
+  padding-block: clamp(80px, 9vw, 132px);
+  padding-inline: clamp(10px, 1.8vw, 24px);
+}
+@media (max-width: 800px) {
+  .nw-landing #waveform {
+    padding-block: 72px;
+    padding-inline: 8px;
+  }
+}
+
 .nw-copy p{color:var(--nw-muted);font-size:17px;line-height:1.75;margin-top:19px;max-width:530px;}
 .nw-points{list-style:none;margin:22px 0 26px;padding:0;display:grid;gap:12px;}
 .nw-points li{display:flex;gap:10px;align-items:start;font-size:14px;color:#cedad1;}
